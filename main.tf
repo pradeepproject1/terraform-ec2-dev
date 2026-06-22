@@ -4,5 +4,6 @@ resource "aws_instance" "dev_ec2" {
   tags = {
     Name        = "${var.project_name}-dev"
     Environment = "dev"
+    Owner = "Pradeep"
   }
 }
