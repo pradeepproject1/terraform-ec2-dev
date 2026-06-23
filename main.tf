@@ -3,6 +3,6 @@ resource "aws_s3_bucket" "dev" {
 
   tags = {
     Name        = var.bucket_name
-    Environment = "dev"
+    Environment = "dev-s3"
   }
 }
