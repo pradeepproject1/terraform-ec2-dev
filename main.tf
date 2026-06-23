@@ -4,6 +4,6 @@ resource "aws_lb" "dev" {
 
   tags = {
     Name        = var.alb_name
-    Environment = "dev"
+    Environment = "dev-alb"
   }
 }
